@@ -1,0 +1,41 @@
+{
+  "id": "loopling.video",
+  "name": "loopling",
+  "description": {
+    "en": "Generate video with the models of the loopling API, using your own API key.",
+    "zh-CN": "用 loopling API 上的视频模型生成视频，使用自己的 API Key。"
+  },
+  "version": "1.0.0",
+  "author": "loopling",
+  "pluginApiVersion": "^1",
+  "main": "dist/index.js",
+  "provider": {
+    "name": "loopling",
+    "settings": {
+      "fields": {
+        "apiKey": {
+          "type": "secret",
+          "title": "API Key",
+          "description": {
+            "en": "Create one at https://loopling.ai/developers/keys. Clips are paid from that account.",
+            "zh-CN": "在 https://loopling.ai/developers/keys?lang=zh 创建，费用从这个账户扣。"
+          },
+          "required": true
+        },
+        "apiBase": {
+          "type": "string",
+          "title": {
+            "en": "API address",
+            "zh-CN": "API 地址"
+          },
+          "description": {
+            "en": "Change it only for a proxy of your own.",
+            "zh-CN": "只有走自己的代理时才需要改。"
+          },
+          "default": "https://loopling.ai",
+          "required": false
+        }
+      }
+    }
+  }
+}

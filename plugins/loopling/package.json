@@ -1,0 +1,11 @@
+{
+  "name": "@reveric-plugins/loopling",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "reveric-plugin build",
+    "pack": "reveric-plugin pack"
+  }
+}
